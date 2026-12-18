@@ -51,14 +51,35 @@ header,.foot{padding-left:0;padding-right:0;margin-left:auto;margin-right:auto}h
  .viewer-controls #pdfLink{font-size:10px;white-space:normal;text-align:right;line-height:1.2}
 }
 .end-links[hidden]{display:none}
+
+/* Gallery viewer: back action at left, identity and zoom centered as one group. */
+.viewer-head{grid-template-columns:minmax(0,1fr) minmax(0,auto) minmax(0,1fr);gap:14px}
+.detail .viewer-head #back{grid-column:1;grid-row:1;justify-self:start;display:inline-flex;align-items:center;gap:8px;border-bottom:0;padding:8px 0;min-height:44px;color:#111;font-size:14px;font-weight:500}
+.viewer-head #back .back-arrow{font-size:26px;line-height:1}
+.viewer-head #back:hover span:last-child{text-decoration:underline;text-underline-offset:4px}
+.viewer-center{grid-column:2;grid-row:1;justify-self:center;min-width:0;display:flex;align-items:center;justify-content:center;gap:22px}
+.viewer-center .viewer-identity{max-width:min(36vw,420px);flex:0 1 auto;min-width:0}
+.viewer-center .viewer-separator{height:51px;width:1px;background:#aaa;flex:none}
+.viewer-center .zoom-controls{flex:none}
+@media(max-width:700px){
+ .viewer-head{grid-template-columns:minmax(0,1fr);gap:8px;padding:8px 12px 12px}
+ .detail .viewer-head #back{grid-column:1;grid-row:1;min-height:36px;padding:2px 0;font-size:12px}
+ .viewer-head #back .back-arrow{font-size:23px}
+ .viewer-center{grid-column:1;grid-row:2;width:100%;gap:12px}
+ .viewer-center .viewer-identity{max-width:calc(100% - 155px);min-width:0}
+ .viewer-center .viewer-separator{height:42px}
+ .viewer-center .zoom-controls{gap:4px}
+ .viewer-center .zoom-controls button{min-width:36px;padding:4px 7px}
+ .viewer-center .zoom-controls #zoomReset{min-width:53px}
+}
 </style></head>
 <body><canvas id="pageField" aria-hidden="true"></canvas><header><div class="brand">색채실습 <span>2026 GRAPHIC DESIGN EXHIBITION</span></div><div class="exhibition">우리끼리 웹공유전시<span>AN ONLINE EXHIBITION OF OUR OWN</span></div></header>
 <main class="stage" id="stage" aria-label="학생 작품 전시"><canvas id="lines" aria-hidden="true"></canvas><div class="tiles" id="tiles"></div><canvas id="division" aria-hidden="true"></canvas></main>
 <footer class="foot"><span>2026 / A + B</span><span>37 WORKS · 학생 이름을 선택하세요</span></footer>
 <section class="detail" id="detail" role="dialog" aria-modal="true" aria-labelledby="student">
- <div class="viewer-head"><div class="viewer-identity"><h1 id="student"></h1><div id="workTitle"></div><p id="group"></p></div><div class="zoom-controls"><button id="zoomOut" aria-label="축소">−</button><button id="zoomReset" aria-label="원본 비율에 맞추기">100%</button><button id="zoomIn" aria-label="확대">+</button></div><button id="back" type="button">전시로 돌아가기</button></div>
+ <div class="viewer-head"><button id="back" type="button"><span class="back-arrow" aria-hidden="true">←</span><span>다른 학생 작품 보기</span></button><div class="viewer-center"><div class="viewer-identity"><h1 id="student"></h1><div id="workTitle"></div><p id="group"></p></div><div class="viewer-separator" aria-hidden="true"></div><div class="zoom-controls"><button id="zoomOut" aria-label="축소">−</button><button id="zoomReset" aria-label="원본 비율에 맞추기">100%</button><button id="zoomIn" aria-label="확대">+</button></div></div></div>
  <div id="viewerScroll" class="viewer-scroll"><div class="viewer-page" id="viewerPage"><canvas id="pdfCanvas" aria-label="작품집 페이지"></canvas><div id="viewerStatus" class="viewer-status" role="status"></div></div>
- <div class="ending" id="ending" hidden><div class="end-kicker">우리끼리 웹공유전시 / 2026</div><div class="end-name" id="endName"></div><p id="endTitle"></p><div class="end-links" id="websiteLinks"></div><button id="endBack">전시로 돌아가기</button></div></div>
+ <div class="ending" id="ending" hidden><div class="end-kicker">우리끼리 웹공유전시 / 2026</div><div class="end-name" id="endName"></div><p id="endTitle"></p><div class="end-links" id="websiteLinks"></div><button id="endBack">다른 학생 작품 보기</button></div></div>
  <div class="viewer-controls"><div class="page-controls"><button id="prev" type="button" aria-label="이전 페이지">←</button><span id="counter">0 / 0</span><button id="next" type="button" aria-label="다음 페이지">→</button></div><a id="pdfLink" target="_blank" rel="noopener noreferrer">PDF 열기 ↗</a></div>
 </section>
 <script type="module">
