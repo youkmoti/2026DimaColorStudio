@@ -194,6 +194,15 @@
     ]
   },
   {
+    "id": "b14",
+    "name": "정가온",
+    "group": "B",
+    "title": "TUNEIQUE",
+    "pdf": "works/b14.pdf",
+    "pages": 7,
+    "links": []
+  },
+  {
     "id": "b15",
     "name": "현승지",
     "group": "B",
@@ -340,6 +349,15 @@
         "url": "https://jaemin-arch.github.io/harrow-oak/"
       }
     ]
+  },
+  {
+    "id": "a25",
+    "name": "김태형",
+    "group": "A",
+    "title": "도트와 색채로 다시 만나는 언더테일",
+    "pdf": "works/a25.pdf",
+    "pages": 12,
+    "links": []
   },
   {
     "id": "a26",
