@@ -1,0 +1,528 @@
+[
+  {
+    "id": "b01",
+    "name": "김민경",
+    "group": "B",
+    "title": "RENDERION",
+    "pdf": "works/b01.pdf",
+    "pages": 13,
+    "links": [
+      {
+        "label": "VIEW WEBSITE",
+        "url": "https://kuddmik.github.io/renderion/"
+      }
+    ]
+  },
+  {
+    "id": "b02",
+    "name": "전예일",
+    "group": "B",
+    "title": "소금쟁이 & 낙엽",
+    "pdf": "works/b02.pdf",
+    "pages": 18,
+    "links": [
+      {
+        "label": "VIEW WEBSITE",
+        "url": "https://yale-water-strider-leaves.netlify.app"
+      }
+    ]
+  },
+  {
+    "id": "b03",
+    "name": "장서영",
+    "group": "B",
+    "title": "SÉLUNE",
+    "pdf": "works/b03.pdf",
+    "pages": 16,
+    "links": [
+      {
+        "label": "VIEW WEBSITE",
+        "url": "https://syjang2005-source.github.io/selune/"
+      }
+    ]
+  },
+  {
+    "id": "b04",
+    "name": "김도헌",
+    "group": "B",
+    "title": "색채실습 기말 프로젝트",
+    "pdf": "works/b04.pdf",
+    "pages": 20,
+    "links": [
+      {
+        "label": "VIEW WEBSITE",
+        "url": "https://m.site.naver.com/2mVIW"
+      }
+    ]
+  },
+  {
+    "id": "b05",
+    "name": "민윤지",
+    "group": "B",
+    "title": "페리페라 웹·앱 리디자인",
+    "pdf": "works/b05.pdf",
+    "pages": 10,
+    "links": [
+      {
+        "label": "VIEW WEBSITE",
+        "url": "https://peripera-color-studio-2612.driedmallard.chatgpt.site"
+      },
+      {
+        "label": "VIEW MOBILE",
+        "url": "https://peripera-mobile-2612.driedmallard.chatgpt.site/"
+      }
+    ]
+  },
+  {
+    "id": "b06",
+    "name": "백다은",
+    "group": "B",
+    "title": "FLOVEO — Dear Winter",
+    "pdf": "works/b06.pdf",
+    "pages": 15,
+    "links": [
+      {
+        "label": "VIEW WEBSITE",
+        "url": "https://floveo-dear-winter-26.wintrymacaw16384.chatgpt.site"
+      }
+    ]
+  },
+  {
+    "id": "b07",
+    "name": "선현경",
+    "group": "B",
+    "title": "색채실습 기말 프로젝트",
+    "pdf": "works/b07.pdf",
+    "pages": 15,
+    "links": [
+      {
+        "label": "VIEW WEBSITE",
+        "url": "https://fixonoffff-cpu.github.io/"
+      },
+      {
+        "label": "VIEW MOBILE",
+        "url": "https://fixonoffff-cpu.github.io/mobile/"
+      }
+    ]
+  },
+  {
+    "id": "b08",
+    "name": "이유나",
+    "group": "B",
+    "title": "Andrew Lloyd Webber",
+    "pdf": "works/b08.pdf",
+    "pages": 12,
+    "links": [
+      {
+        "label": "VIEW WEBSITE",
+        "url": "https://yunana4731-lab.github.io/AndrewLloydWebber/"
+      }
+    ]
+  },
+  {
+    "id": "b09",
+    "name": "이준영",
+    "group": "B",
+    "title": "독립영화관 웹사이트 디자인",
+    "pdf": "works/b09.pdf",
+    "pages": 14,
+    "links": [
+      {
+        "label": "VIEW WEBSITE",
+        "url": "https://frame-cinema-eosin.vercel.app/"
+      }
+    ]
+  },
+  {
+    "id": "b10",
+    "name": "이찬희",
+    "group": "B",
+    "title": "MONOLAB — Formula 1",
+    "pdf": "works/b10.pdf",
+    "pages": 15,
+    "links": [
+      {
+        "label": "VIEW WEBSITE",
+        "url": "https://areyouicy.github.io/monolab/MONOLAB_Website/#main"
+      }
+    ]
+  },
+  {
+    "id": "b11",
+    "name": "이해린",
+    "group": "B",
+    "title": "ERIC NAM FAN PAGE",
+    "pdf": "works/b11.pdf",
+    "pages": 15,
+    "links": [
+      {
+        "label": "VIEW WEBSITE",
+        "url": "https://wandowando.github.io/ericnyeo-fanpage/"
+      },
+      {
+        "label": "VIEW MOBILE",
+        "url": "https://wandowando.github.io/ericnyeo-moblie/"
+      }
+    ]
+  },
+  {
+    "id": "b12",
+    "name": "장다한",
+    "group": "B",
+    "title": "StarCanvas",
+    "pdf": "works/b12.pdf",
+    "pages": 6,
+    "links": [
+      {
+        "label": "VIEW WEBSITE",
+        "url": "https://starcanvas-night.gladbow64.chatgpt.site/"
+      }
+    ]
+  },
+  {
+    "id": "b13",
+    "name": "윤가영",
+    "group": "B",
+    "title": "LOVE HATE",
+    "pdf": "works/b13.pdf",
+    "pages": 13,
+    "links": [
+      {
+        "label": "VIEW WEBSITE",
+        "url": "https://y070712.github.io/love-hate/"
+      }
+    ]
+  },
+  {
+    "id": "b15",
+    "name": "현승지",
+    "group": "B",
+    "title": "BANANA MILK",
+    "pdf": "works/b15.pdf",
+    "pages": 14,
+    "links": [
+      {
+        "label": "VIEW WEBSITE",
+        "url": "https://m.site.naver.com/2ndI8"
+      }
+    ]
+  },
+  {
+    "id": "b16",
+    "name": "박진욱",
+    "group": "B",
+    "title": "BOTANICA",
+    "pdf": "works/b16.pdf",
+    "pages": 16,
+    "links": [
+      {
+        "label": "VIEW WEBSITE",
+        "url": "https://jinwook1221.github.io/BOTANICA/"
+      }
+    ]
+  },
+  {
+    "id": "b17",
+    "name": "김보경",
+    "group": "B",
+    "title": "Sunday Shade",
+    "pdf": "works/b17.pdf",
+    "pages": 19,
+    "links": [
+      {
+        "label": "VIEW WEBSITE",
+        "url": "https://bgim8308-alt.github.io/sunday-shade/web.html"
+      },
+      {
+        "label": "VIEW APP",
+        "url": "https://bgim8308-alt.github.io/sunday-shade/app.html"
+      }
+    ]
+  },
+  {
+    "id": "b18",
+    "name": "원치우",
+    "group": "B",
+    "title": "너 말고 다른 연애",
+    "pdf": "works/b18.pdf",
+    "pages": 14,
+    "links": [
+      {
+        "label": "VIEW WEBSITE",
+        "url": "http://wantu1006-afk.github.io/Colortest_final/a-love-other-than-yours/#replay"
+      }
+    ]
+  },
+  {
+    "id": "a19",
+    "name": "김민서",
+    "group": "A",
+    "title": "Petalwind",
+    "pdf": "works/a19.pdf",
+    "pages": 19,
+    "links": [
+      {
+        "label": "VIEW WEBSITE",
+        "url": "https://fantastic-bingo-describes-subjective.trycloudflare.com/"
+      }
+    ]
+  },
+  {
+    "id": "a20",
+    "name": "박은용",
+    "group": "A",
+    "title": "색채실습 기말 프로젝트",
+    "pdf": "works/a20.pdf",
+    "pages": 12,
+    "links": [
+      {
+        "label": "VIEW WEBSITE",
+        "url": "https://pey070218-debug.github.io/Pey/"
+      }
+    ]
+  },
+  {
+    "id": "a21",
+    "name": "김규림",
+    "group": "A",
+    "title": "DEVIL’S PLAN",
+    "pdf": "works/a21.pdf",
+    "pages": 15,
+    "links": [
+      {
+        "label": "VIEW WEBSITE",
+        "url": "https://kgyurim24-beep.github.io/devils-plan/"
+      }
+    ]
+  },
+  {
+    "id": "a22",
+    "name": "김서현",
+    "group": "A",
+    "title": "KING GNU",
+    "pdf": "works/a22.pdf",
+    "pages": 12,
+    "links": [
+      {
+        "label": "VIEW WEBSITE",
+        "url": "https://cerulean-clafoutis-e41fb1.netlify.app/"
+      }
+    ]
+  },
+  {
+    "id": "a23",
+    "name": "김예제",
+    "group": "A",
+    "title": "GOKSEON 곡선",
+    "pdf": "works/a23.pdf",
+    "pages": 11,
+    "links": [
+      {
+        "label": "VIEW WEBSITE",
+        "url": "https://yejekim0506.github.io/gokseon-live/"
+      },
+      {
+        "label": "VIEW APP",
+        "url": "https://yejekim0506.github.io/gokseon-live/app.html#launch"
+      }
+    ]
+  },
+  {
+    "id": "a24",
+    "name": "김재민",
+    "group": "A",
+    "title": "HARROW OAK",
+    "pdf": "works/a24.pdf",
+    "pages": 12,
+    "links": [
+      {
+        "label": "VIEW WEBSITE",
+        "url": "https://jaemin-arch.github.io/harrow-oak/"
+      }
+    ]
+  },
+  {
+    "id": "a26",
+    "name": "박태성",
+    "group": "A",
+    "title": "KC 힙합 레이블",
+    "pdf": "works/a26.pdf",
+    "pages": 11,
+    "links": [
+      {
+        "label": "VIEW WEBSITE",
+        "url": "https://saturn07st.github.io/kcthecompany/"
+      }
+    ]
+  },
+  {
+    "id": "a27",
+    "name": "서연교",
+    "group": "A",
+    "title": "WhyKiiiKiii",
+    "pdf": "works/a27.pdf",
+    "pages": 18,
+    "links": [
+      {
+        "label": "VIEW WEBSITE",
+        "url": "https://syeongyo1227-ui.github.io/why_kiiikiii_album/"
+      }
+    ]
+  },
+  {
+    "id": "a28",
+    "name": "안민정",
+    "group": "A",
+    "title": "DOHAN’S 1ST TEA CAFE",
+    "pdf": "works/a28.pdf",
+    "pages": 12,
+    "links": [
+      {
+        "label": "VIEW WEBSITE",
+        "url": "https://harang0126.github.io/wed-page/"
+      },
+      {
+        "label": "VIEW APP",
+        "url": "https://harang0126.github.io/app-page/"
+      }
+    ]
+  },
+  {
+    "id": "a29",
+    "name": "유초은",
+    "group": "A",
+    "title": "coeyhand",
+    "pdf": "works/a29.pdf",
+    "pages": 19,
+    "links": [
+      {
+        "label": "VIEW WEBSITE",
+        "url": "https://heycoey.github.io/coeyhand/#main"
+      }
+    ]
+  },
+  {
+    "id": "a30",
+    "name": "장미연",
+    "group": "A",
+    "title": "helios",
+    "pdf": "works/a30.pdf",
+    "pages": 10,
+    "links": [
+      {
+        "label": "VIEW WEBSITE",
+        "url": "https://claude.ai/artifact/8ioirGUseEq4eKtZXVDxS9#app-main"
+      }
+    ]
+  },
+  {
+    "id": "a31",
+    "name": "윤어진",
+    "group": "A",
+    "title": "Life is a Box of Chocolates",
+    "pdf": "works/a31.pdf",
+    "pages": 13,
+    "links": [
+      {
+        "label": "VIEW WEBSITE",
+        "url": "https://yuuuneojin.github.io/Colortest_Final/"
+      },
+      {
+        "label": "VIEW MOBILE",
+        "url": "https://yuuuneojin.github.io/Colortest_Final/mobile/"
+      }
+    ]
+  },
+  {
+    "id": "a32",
+    "name": "이종호",
+    "group": "A",
+    "title": "색채실습 기말 프로젝트",
+    "pdf": "works/a32.pdf",
+    "pages": 12,
+    "links": [
+      {
+        "label": "VIEW WEBSITE",
+        "url": "https://ljh070805-create.github.io/ColorTest_final6/"
+      },
+      {
+        "label": "VIEW MOBILE",
+        "url": "https://ljh070805-create.github.io/ColorTest_final7/"
+      }
+    ]
+  },
+  {
+    "id": "a33",
+    "name": "이준희",
+    "group": "A",
+    "title": "ODD HR",
+    "pdf": "works/a33.pdf",
+    "pages": 18,
+    "links": [
+      {
+        "label": "VIEW WEBSITE",
+        "url": "https://raw.githack.com/flymonkeyff/odd-hr-app/promo-site/web/index.html"
+      },
+      {
+        "label": "VIEW MOBILE",
+        "url": "https://raw.githack.com/flymonkeyff/odd-hr-app/promo-site/mobile/index.html"
+      }
+    ]
+  },
+  {
+    "id": "a34",
+    "name": "이채은",
+    "group": "A",
+    "title": "롯데월드 어드벤처 나이트 퍼레이드",
+    "pdf": "works/a34.pdf",
+    "pages": 10,
+    "links": [
+      {
+        "label": "VIEW WEBSITE",
+        "url": "https://lotte-world-parade.netlify.app"
+      }
+    ]
+  },
+  {
+    "id": "a35",
+    "name": "이호성",
+    "group": "A",
+    "title": "STAY WITH ME CINEMA",
+    "pdf": "works/a35.pdf",
+    "pages": 14,
+    "links": [
+      {
+        "label": "VIEW WEBSITE",
+        "url": "https://staywithme-cinema-126.valiantflint16.chatgpt.site"
+      }
+    ]
+  },
+  {
+    "id": "a36",
+    "name": "최정은",
+    "group": "A",
+    "title": "VOLTA",
+    "pdf": "works/a36.pdf",
+    "pages": 12,
+    "links": [
+      {
+        "label": "VIEW WEBSITE",
+        "url": "https://claude.ai/artifact/CnKfrMh4CPbVWXkpUZkyE1#main"
+      }
+    ]
+  },
+  {
+    "id": "a37",
+    "name": "허은",
+    "group": "A",
+    "title": "색채실습 기말 프로젝트",
+    "pdf": "works/a37.pdf",
+    "pages": 11,
+    "links": [
+      {
+        "label": "VIEW WEBSITE",
+        "url": "https://singular-lily-93e18b.netlify.app"
+      }
+    ]
+  }
+]
